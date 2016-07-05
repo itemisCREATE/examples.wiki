@@ -1,5 +1,3 @@
-# Welcome to the YAKINDU Statechart Tools Examples Repository!
-
 This repository is hosting sample state machine models, code, instructions etc. for **YAKINDU Statechart Tools**, a tool suite to create and simulate state machines. Additionally, you use YAKINDU Statechart Tools to turn your state machines into source code of several programming languages.
 
 The examples contained in this repository are here …
