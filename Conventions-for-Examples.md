@@ -1,4 +1,3 @@
-# Conventions for Examples
 You want to create and submit your own example? Great! While doing so, please stick to the following conventions:
 
 ## Directory
