@@ -1,14 +1,14 @@
 You want to create and submit your own example? Great! While doing so, please stick to the following conventions:
 
 ## Directory
-Each example must reside in a directory of its own within the repository's root directory. Please choose a descriptive directory name! It **must** be all lower case with an underscore as word separator.
+Each example must reside in a directory of its own within the repository's root directory. Please choose a descriptive directory name! It **must** be lower case with words separated by underscores.
 * Example: ``coffee_machine``
 
 ## Description
-An example should have a description. The documentation **must** be in HTML, and it **must** be in a file named ``index.html`` on the top level of your example directory.
+An example should have a description. The documentation **must** be in HTML, and it **must** be in a file named _index.html_ on the top level of your example directory.
 * Example: ``coffee_machine/index.html``
 
-Please use the following HTML code as a template for your ``index.html`` file and modify it as needed:
+Please use the following HTML code as a template for your _index.html_ file and modify it as needed:
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -24,3 +24,16 @@ Please use the following HTML code as a template for your ``index.html`` file an
   <p><img class="standard-image" alt="The state machine" src="images/the_state_machine.png"/></p>
 </body>
 ```
+
+## Images
+Images **must** be contained in a directory named _images_.
+* Example: ``coffee_machine/images/the_state_machine.png``
+
+## Names
+Names of directories and files **must** be lower case with words separated by underscores.
+
+## Example Title
+An example **must** have a title which should describe the example as concise as possible. The title must occur identically at the following places:
+* as the ``<title>`` element in the _index.html_ file,
+* as the first (and only) ``<h1>`` element in the _index.html_ file,
+* as the ``title`` attribute in the _metadata.json_ file.
