@@ -25,9 +25,13 @@ Please use the following HTML code as a template for your _index.html_ file and 
 </body>
 ```
 
-## Images
+## Image Directory
 Images **must** be contained in a directory named _images_.
 * Example: ``coffee_machine/images/the_state_machine.png``
+
+## Model Directory
+State machine models **should** be contained in a directory named _model_.
+* Example: ``coffee_machine/model/coffee_machine_01.sct``
 
 ## Names of Files and Directories
 Names of example directories **must** be lower case with words separated by underscores. Files within example directories and subordinate directories **should** follow the same naming convention.
