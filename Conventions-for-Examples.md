@@ -37,3 +37,6 @@ An example **must** have a title which should describe the example as concise as
 * as the ``<title>`` element in the _index.html_ file,
 * as the first (and only) ``<h1>`` element in the _index.html_ file,
 * as the ``title`` attribute in the _metadata.json_ file.
+
+## No Generated Artifacts in the Repository
+Generated artifacts, like C or Java sources produced by a code generator or binaries produced by a compiler do no belong into the repository. If any manual steps are needed to reproduce such artifacts, please describe them in your example's documentation, i.&nbsp;e. in the _index.html_ file.
