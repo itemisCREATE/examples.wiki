@@ -1,6 +1,6 @@
 You want to create and submit your own example? Great! While doing so, please stick to the following conventions:
 
-## Directory
+## Example Directory
 Each example must reside in a directory of its own within the repository's root directory. Please choose a descriptive directory name! It **must** be lower case with words separated by underscores.
 * Example: ``coffee_machine``
 
@@ -29,8 +29,8 @@ Please use the following HTML code as a template for your _index.html_ file and 
 Images **must** be contained in a directory named _images_.
 * Example: ``coffee_machine/images/the_state_machine.png``
 
-## Names
-Names of directories and files **must** be lower case with words separated by underscores.
+## Names of Files and Directories
+Names of example directories **must** be lower case with words separated by underscores. Files within example directories and subordinate directories **should** follow the same naming convention.
 
 ## Example Title
 An example **must** have a title which should describe the example as concise as possible. The title must occur identically at the following places:
