@@ -1,4 +1,12 @@
-Using the example wizard to create a local copy of the examples repository can fail due to a number of reasons.
+## Network Problems Inhibiting Access to the Examples Repository
+The example wizard tries to download a copy of the YAKINDU Statechart Tools examples repository and install it on your local machine. However, if your Internet access is restricted or you don't have Internet access at all, this will fail.
 
-In this case you can manually create a local copy of the examples repository. Here's how to proceed:
+## Creating a Local Copy
+To circumvent this problem, you can
+1. download the examples repository elsewhere, i.&nbsp;e. on a computer with Internet access,
+1. copy it to the computer you want to run YAKINDU Statechart Tools, and
+1. have the examples wizard work with that local copy.
+
+Subsequently we will explain the necessary steps in detail.
+
 …
