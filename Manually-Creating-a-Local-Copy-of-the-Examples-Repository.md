@@ -14,8 +14,18 @@ Subsequently we will explain the necessary steps in detail.
 1. Click on the green _Clone or download_ button. A submenu opens.
 1. In the submenu, click on _Download ZIP_.
 1. The download starts and transfers the ZIP archive file _examples-release.zip_ to your computer.
-1. Unpack the archive file with a ZIP tool, like for instance [7-Zip](http://www.7-zip.org/). A directory named _examples-release_ is created. It contains the YAKINDU Statechart Tools examples repository.
+1. Copy the _examples-release.zip_ file to the computer without Internet access and continue with the following steps on that machine.
+1. Unpack the archive file with a ZIP tool, like for instance [7-Zip](http://www.7-zip.org/). A directory named _examples-release_ is created, containing the YAKINDU Statechart Tools examples repository.
+1. **TBD:** _Explain how to instruct the example wizard to use the unpacked directory._
 
-## To be Explained
-* How to direct the example wizard to the unpacked directory
-* Doing the same with a clone of the Git repository
+### Cloning the Git Repository
+Cloning the examples repository containing the YAKINDU Statechart Tools examples is more complex than just downloading a ZIP archive. However, you will get certain advantages in return, like the ability to detect and receive updates, the option to create your own examples and submit them as a pull request, or the complete history of the examples repository – which could also be considered a drawback, taking its size into account.
+
+1. Clone [https://github.com/Yakindu/examples.git] to your local computer. If you are using a command-line tool, the proper command is ``git clone 'https://github.com/Yakindu/examples.git'``. It will create the directory _examples_ on your disk.
+1. Step into that directory: ``cd examples``.
+1. Checkout the _release_ branch: ``git checkout release``. Now the _examples_ directory reflects the current release state.
+1. In the YAKINDU Statechart Tools main menu, select _File → New → Example…_. The _New Example_ dialog opens.
+1. In the _New Example_ dialog, select _YAKINDU Statechart Examples_ and click on _Next >_. The example wizard opens.
+1. When the example wizard is opened for the first time, there are no examples on the local disk yet.
+
+_To be continued …_
