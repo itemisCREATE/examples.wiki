@@ -9,4 +9,9 @@ To circumvent this problem, you can
 
 Subsequently we will explain the necessary steps in detail.
 
-…
+### Downloading the Repository as a ZIP Archive
+1. On a computer with Internet access, go to the [examples repository's release branch](https://github.com/Yakindu/examples/tree/release).
+1. Click on the green _Clone or download_ button. A submenu opens.
+1. In the submenu, click on _Download ZIP_.
+1. The download starts and transfers the ZIP archive file _examples-release.zip_ to your computer.
+1. Unpack the archive file with a ZIP tool, like for instance [7-Zip](http://www.7-zip.org/). A directory named _examples-release_ is created. It contains the YAKINDU Statechart Tools examples repository.
