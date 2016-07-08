@@ -1,9 +1,9 @@
 * [Welcome to The YAKINDU Statechart Tools examples repository](../)]
-* [Examples repository and example wizard](../Page-Not-Available-Yet)Page-Not-Available-Yet)
+* [Examples repository and example wizard](../Page-Not-Available-Yet)
 * [How to use the example wizard](../Page-Not-Available-Yet)
  * [Using the example wizard for the first time](../Page-Not-Available-Yet)
  * [Browsing the example repository](../Page-Not-Available-Yet)
- * [Manually Creating a Local Copy of the Examples Repository](../Page-Not-Available-Yet)Manually-Creating-a-Local-Copy-of-the-Examples-Repository)
+ * [Manually Creating a Local Copy of the Examples Repository](../Manually-Creating-a-Local-Copy-of-the-Examples-Repository)
  * [Updating the example repository](../Page-Not-Available-Yet)
 * [Creating a YAKINDU Statechart Tools example](../Page-Not-Available-Yet)
  * [Creating a directory](../Page-Not-Available-Yet)
