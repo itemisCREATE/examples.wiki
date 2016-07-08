@@ -1,4 +1,4 @@
-* [Welcome to The YAKINDU Statechart Tools examples repository](.)]
+* [Welcome to The YAKINDU Statechart Tools examples repository](.)
 * [Examples repository and example wizard](Examples-Repository-and-Example-Wizard)
 * [How to use the example wizard](How-to-Use-the-Example-Wizard)
  * [Using the example wizard for the first time](Using-the-Example-Wizard-for-the-First-Time)
