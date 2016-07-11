@@ -23,6 +23,7 @@ Please use the following HTML code as a template for your _index.html_ file and 
     You can use images like this one:</p>
   <p><img class="standard-image" alt="The state machine" src="images/the_state_machine.png"/></p>
 </body>
+</html>
 ```
 
 ## Image Directory
