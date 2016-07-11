@@ -21,7 +21,7 @@ Please use the following HTML code as a template for your _index.html_ file and 
 
   <h1>The Example's Title Goes Here</h1>
 
-  <p>The example's description goes here. Use HTML elements as you see fit.
+  <p>The example's description goes here in HTML format.
     You can use images like this one:</p>
 
   <p>
