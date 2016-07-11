@@ -18,10 +18,17 @@ Please use the following HTML code as a template for your _index.html_ file and 
 <link href="../css/style.css" rel="stylesheet">
 </head>
 <body class="body-container">
+
   <h1>The Example's Title Goes Here</h1>
+
   <p>The example's description goes here. Use HTML elements as you see fit.
     You can use images like this one:</p>
-  <p><img class="standard-image" alt="The state machine" src="images/the_state_machine.png"/></p>
+
+  <p>
+    <img class="standard-image" alt="The state machine"
+      src="images/the_state_machine.png" />
+  </p>
+
 </body>
 </html>
 ```
