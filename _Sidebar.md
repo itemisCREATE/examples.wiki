@@ -9,5 +9,5 @@
  * [Creating an Example](Creating-an-Example)
  * [Documenting an example](Documenting-an-Example)
  * [Creating example metadata](Creating-Example-Metadata)
-* [Submitting an example](Submitting-an-Example)
+ * [Submitting an example](Submitting-an-Example)
 * [Conventions for examples](Conventions-for-Examples)
