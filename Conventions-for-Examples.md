@@ -45,7 +45,7 @@ State machine models **should** be contained in a directory named _model_.
 Names of example directories **must** be lower case with words separated by underscores. Files within example directories and subordinate directories **should** follow the same naming convention.
 
 ## Example Title
-An example **must** have a title which should describe the example as concise as possible. The title must occur identically at the following places:
+An example **must** have a title which should describe the example as concise as possible. The title **should** be title cased, for example `This Is A Title`. The title must occur identically at the following places:
 * as the ``<title>`` element in the _index.html_ file,
 * as the first (and only) ``<h1>`` element in the _index.html_ file,
 * as the ``title`` attribute in the _metadata.json_ file.
