@@ -19,4 +19,4 @@ What you have to do:
 1. The title **must** be exactly what you have chosen in `index.html`. 
 1. Use the categories properly, so your example can be found. 
 
-Save the file, and you are ready for (submitting your example)[Submitting-an-Example]!
+Save the file, and you are ready for [submitting your example](Submitting-an-Example)!
