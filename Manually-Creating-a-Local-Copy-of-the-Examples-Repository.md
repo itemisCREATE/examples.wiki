@@ -3,6 +3,7 @@ The example wizard tries to download a copy of the YAKINDU Statechart Tools exam
 
 ## Creating a Local Copy
 To circumvent this problem, you can
+
 1. download the examples repository elsewhere, i.&nbsp;e. on a computer with Internet access,
 1. copy it to the computer you want to run YAKINDU Statechart Tools, and
 1. have the examples wizard work with that local copy.
@@ -31,5 +32,9 @@ Cloning the examples repository containing the YAKINDU Statechart Tools examples
 1. In the YAKINDU Statechart Tools main menu, select _File → New → Example…_. The _New Example_ dialog opens.
 1. In the _New Example_ dialog, select _YAKINDU Statechart Examples_ and click on _Next >_. The example wizard opens.
 1. When the example wizard is opened for the first time, there are no examples on the local disk yet.
-
-_To be continued …_
+1. In YAKINDU SCT, select _Window → Preferences_.
+1. Inside there, navigate to _YAKINDU SCT → Exmaple Wizard_.
+1. Click on _Browse..._, and select the folder you just cloned.
+1. Select _OK_.
+1. On the next try, the example wizard will now show a catalogue of YAKINDU SCT examples.
+1. Use the button 
