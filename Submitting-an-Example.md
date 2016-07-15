@@ -7,4 +7,4 @@ You did the following steps:
 * You edited the metadata and renamed the file to metadata.json
 * Doing all of this, you followed the [style conventions](Conventions-for-examples)
 
-Now you can commit your changes and push them to your repository. After you have done that, you can create a pull request which the Yakindu team will review and merge.
+Now you can commit your changes and push them to your repository. After you have done that, you can [create a pull request](https://help.github.com/articles/creating-a-pull-request/) which the Yakindu team will review and merge.
