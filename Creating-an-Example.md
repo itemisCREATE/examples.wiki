@@ -1,32 +1,36 @@
-All you need to create an example basically is an YAKINDU SCT project. There are one or two things you should consider before attempting to publish it as an YAKIND SCT example.
+All you need to create an example basically is a YAKINDU SCT project. There are one or two things you should consider before attempting to publish it as an YAKINDU SCT example.
 
-1. Your example should ideally explain one specific thing (the **scope** should be clear).
+1. Ideally your example should explain one specific thing; the *scope* should be clear.
   * Good: 
 
-    > I created an example showing how to use _Deep History States_
+    > I created an example showing how to use _Deep History States_.
 
   * Also good:
 
-    > I created an _operation_ that adds certain features to Statecharts, e.g. the current time.
+    > I created an _operation_ that adds certain features to statecharts, e.g. getting the current time.
 
   * You can also use stuff not directly belonging to YAKINDU SCT:
 
-    > I created a statechart and want to show how to use it with a certain platform
+    > I created a statechart and want to show how to use it on a certain platform.
 
   * Not as good:
 
-    > I created an insanely huge statechart and used all available features at once
+    > I created an insanely huge statechart and used all available features at once.
 
 2. Your statechart should be as limited in size as possible. An example should **explain**.
 
-As you can see, these requirements are pretty loose. When you think yoour project fits them, continue to read!
-# Forking the Example-Repository
-You will need a GitHub-Account to do this. Navigate to [Yakindu/examples](https://github.com/Yakindu/examples). In the upper right, there's a button named "Fork". Use it.
-Now you have a copy of the Example-Repository in your account, which means you can modify it as much as you want. 
-Now, you need to clone your forked repository to your computer. 
+As you can see, these requirements are pretty loose. If you think your project fits to them, continue reading.
 
-Move your project (one directory) to the repository directory. The directory's name will match the project name you selected. You can rename the directory; do so to make sure it follows our naming conventions: all lowercase, words connected with underscores: `this_is_good`, `ThisIsNot`.
+# Forking the Examples Repository
 
-Basically, you are done - but we still need to make sure that other users have a chance to understand what your example does and why they should try it. Also, YAKINDU SCT needs a way to know that your directory contains an example.
+You need a GitHub account to do the following.
 
-Continue with [Documenting an Example](Documenting-an-Example).
+1. Navigate to [Yakindu/examples](https://github.com/Yakindu/examples).
+1. In the upper right, there's a _Fork_ button. Click on it.
+1. Now you have a copy of the examples repository in your account. You can modify it as you like.
+1. Clone your forked repository to your computer.
+1. Move your project directory to the repository directory on your machine. The directory name should match the project name. If needed, please rename the directory so it matches the [examples repository's naming conventions](Conventions-for-Examples).
+
+Now you need to make sure that other users have a chance to understand what your example does and why they should try it. Also, YAKINDU SCT's example wizard needs a way to know that your directory contains an example.
+
+Continue with section ["Documenting an Example"](Documenting-an-Example).

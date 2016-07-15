@@ -43,6 +43,8 @@ State machine models **should** be contained in a directory named _model_.
 
 ## Names of Files and Directories
 Names of example directories **must** be lower case with words separated by underscores. Files within example directories and subordinate directories **should** follow the same naming convention.
+* Example: ``this_is_a_good_title``
+* Counterexample: ``ThisIs-Not-a_good_Title``
 
 ## Example Title
 An example **must** have a title which should describe the example as concise as possible. The title **should** be capitalized properly, for example `This is a Suitable Title`. If unsure which words to capitalize or not, these [capitalization rules for titles](http://grammar.yourdictionary.com/capitalization/rules-for-capitalization-in-titles.html) are helpful.
