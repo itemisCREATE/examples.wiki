@@ -18,7 +18,7 @@ Subsequently we will explain the necessary steps in detail.
 1. Copy the _examples-release.zip_ file to the computer without Internet access and continue with the following steps on that machine.
 1. Unpack the archive file with a ZIP tool, like for instance [7-Zip](http://www.7-zip.org/). A directory named _examples-release_ is created, containing the YAKINDU Statechart Tools examples repository.
 1. In YAKINDU SCT, select _Window → Preferences_.
-1. Inside there, navigate to _YAKINDU SCT → Exmaple Wizard_.
+1. Inside there, navigate to _YAKINDU SCT → Example Wizard_.
 1. Click on _Browse..._, and select the folder you just extracted from the zip-file.
 1. Select _OK_.
 1. On the next try, the example wizard will now show a catalogue of YAKINDU SCT examples.
@@ -33,7 +33,7 @@ Cloning the examples repository containing the YAKINDU Statechart Tools examples
 1. In the _New Example_ dialog, select _YAKINDU Statechart Examples_ and click on _Next >_. The example wizard opens.
 1. When the example wizard is opened for the first time, there are no examples on the local disk yet.
 1. In YAKINDU SCT, select _Window → Preferences_.
-1. Inside there, navigate to _YAKINDU SCT → Exmaple Wizard_.
+1. Inside there, navigate to _YAKINDU SCT → Example Wizard_.
 1. Click on _Browse..._, and select the folder you just cloned.
 1. Select _OK_.
 1. On the next try, the example wizard will now show a catalogue of YAKINDU SCT examples.
