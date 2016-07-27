@@ -2,6 +2,6 @@ The **Example Wizard**, which is part of YAKINDU Statechart Tools since release 
 
 Upon its first invocation, the example wizard downloads the online examples repository and creates a copy on your local disk. After that, all examples are immediately available to you, even if you are offline. The example wizard will notice when new examples are available in the online repository and offers to download them. It is also possible to download the examples repository out-of-band and later tell the example wizard where it can find the local copy.
 
-The subsequent sections explain in detail [how to work with the example wizard](How-to-Use-the-Example-Wizard). They also describe how you can [create](Creating-a-YAKINDU-Statechart-Tools-Example) and [submit](Submitting-an-Example) your own example. Oh, and there's a list of [conventions](Conventions-for-Examples) that should be observed.
+The subsequent sections explain in detail how you can [create](Creating-a-YAKINDU-Statechart-Tools-Example) and [submit](Submitting-an-Example) your own example. Please also note our [conventions](Conventions-for-Examples).
 
 The YAKINDU team is excited to receive many valuable contributions from the community, for the benefit of all!
