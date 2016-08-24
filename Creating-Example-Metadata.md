@@ -8,6 +8,7 @@ A well-formed metadata file looks like this:
 {
 	"id": "org.yakindu.sct.examples.example_template",
 	"title": "Example Template",
+	"description": "Please replace this text by a short description of your example.",
 	"category": [
 		"open source",
 		"basic"
@@ -16,8 +17,10 @@ A well-formed metadata file looks like this:
 ```
 
 What you have to do:
+
 1. Give your example a unique ID. Choose whatever you want, you can just replace `example_template` with your foldername.
 1. The title **must** be exactly what you have chosen in `index.html`. 
+1. The description should be a short summary of your example. One or two sentences suffice.
 1. In priciple you can choose the number and names of categories freely. However, please do so properly, so your example can be found. 
 
 Save the file, and you are ready for [submitting your example](Submitting-an-Example)!
