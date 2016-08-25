@@ -1,5 +1,6 @@
 * [Welcome to The YAKINDU Statechart Tools examples repository](.)
 * [Examples repository and example wizard](Examples-Repository-and-Example-Wizard)
+ * [Downloading an example](Downloading-an-example)
 * [Creating a YAKINDU Statechart Tools example](Creating-a-YAKINDU-Statechart-Tools-Example)
  * [Creating an Example](Creating-an-Example)
  * [Documenting an example](Documenting-an-Example)
