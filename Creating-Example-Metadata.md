@@ -6,9 +6,13 @@ A well-formed metadata file looks like this:
 
 ```
 {
-	"id": "org.yakindu.sct.examples.example_template",
-	"title": "Example Template",
-	"description": "Please replace this text by a short description of your example.",
+	"id": "org.yakindu.sct.examples.sample",
+	"title": "Example Title",
+	"description": "This is a short description of this example.",
+	"previewImage": "preview-image-ideally-442px-wide-295px-heigh.jpg",
+	"author": "Joe Doe",
+	"organization": "Internet Cats, Inc.",
+	"license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
 	"category": [
 		"open source",
 		"basic"
