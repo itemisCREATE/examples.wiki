@@ -1,8 +1,6 @@
 After you have documented your example, the only task left is to write some metadata for YAKINDU SCT's example wizard. The metadata essentially contains the display title of your example and its categories.
 
-Metadata have to go to the `metadata.json` file. If you copied `metadata.json_deactivated` from the `example_template` folder, please rename it to `metadata.json`.
-
-A well-formed metadata file looks like this:
+Metadata have to go to the `metadata.json` file. A well-formed metadata file looks like this:
 
 ```
 {
@@ -22,9 +20,13 @@ A well-formed metadata file looks like this:
 
 What you have to do:
 
-1. Give your example a unique ID. Choose whatever you want, you can just replace `example_template` with your foldername.
-1. The title **must** be exactly what you have chosen in `index.html`. 
-1. The description should be a short summary of your example. One or two sentences suffice.
-1. In priciple you can choose the number and names of categories freely. However, please do so properly, so your example can be found. 
+1. Give your example a unique *ID*. Choose whatever you want.
+1. The *title* **must** be exactly what you have chosen in `index.html`. 
+1. The *description* should be a short summary of your example. One or two sentences suffice.
+1. In priciple you can freely choose the number and names of *categories*. However, please do so properly, so your example can be found.
+1. Use the optional *previewImage* attribute to specify a image file that characterizes your example. Ideally it is 442 pixels wide and 295 pixels high.
+1. Your name goes to the *author* attribute.
+1. If you are working for an *organization*, you can optionally specify it.
+1. What's the license of your example? Please specify it in the *license* attribute.
 
 Save the file, and you are ready for [submitting your example](Submitting-an-Example)!
