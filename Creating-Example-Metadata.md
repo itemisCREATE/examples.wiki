@@ -1,6 +1,6 @@
 After you have documented your example, the only task left is to write some metadata for YAKINDU Statechart Tools' example wizard. The metadata essentially contains the display title of your example and its categories.
 
-Metadata have to go to the `metadata.json` file. A well-formed metadata file looks like this:
+Metadata have to go to the `metadata.json` file. A well-formed metadata file is a JSON structure and looks like this:
 
 ```
 {
@@ -28,5 +28,7 @@ What you have to do:
 1. Your name goes to the *author* attribute.
 1. If you are working for an *organization*, you can optionally specify it.
 1. What's the license of your example? Please specify it in the *license* attribute.
+
+Please note that future versions of the example wizard might support additional fields. If – for whatever reason – you'd like to add your own additional fields to the JSON structure, please make sure their names begin with `x-`. The example wizard will never these fields.
 
 Save the file, and you are ready for [submitting your example](Submitting-an-Example)!
