@@ -6,7 +6,7 @@ This should contain the following directory and files:
 * `images`
 * `.gitignore`
 * `index.html`
-* `metadata.json_deactivated`
+* `metadata.json`
 
 The `index.html` file is the place where you document your project. Open it in an HTML or text editor of your choice – it should turn out to be basically self-explanatory. Your example's title needs to go in two places, which are marked in the HTML file: the `<title>` element and the `<h1>` element. You are not meant to use more than one `<h1>` element, so please only use headings like `<h2>`, `<h3>` etc. on deeper-nested levels. Your title should be crisp and unique inside of the examples repository. It's the one that's displayed in the example wizard and should tell people what they can expect from your example.
 
