@@ -8,7 +8,10 @@ Each example must reside in a directory of its own within the repository's root 
 An example should have a description. The documentation **must** be in HTML, and it **must** be in a file named _index.html_ on the top level of your example directory.
 * Example: ``coffee_machine/index.html``
 
-Please use the following HTML code as a template for your _index.html_ file and modify it as needed:
+Please use the following HTML code as a template for your _index.html_ file and modify it as needed. However, please make sure to leave the outer frame intact. What you should change is
+* the **title**, i.e. the text between `<title>` and `</title>` and
+* the **actual contents**, i.e. the text between `<div class="primary">` and the associated `</div>` near the end.
+
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -18,17 +21,19 @@ Please use the following HTML code as a template for your _index.html_ file and 
 <link href="../css/style.css" rel="stylesheet">
 </head>
 <body class="body-container">
+  <div class="primary">
 
-  <h1>The Example's Title Goes Here</h1>
+    <h1>The Example's Title Goes Here</h1>
 
-  <p>The example's description goes here in HTML format.
-    You can use images like this one:</p>
+    <p>The example's description goes here in HTML format.
+      You can use images like this one:</p>
 
-  <p>
-    <img class="standard-image" alt="The state machine"
-      src="images/the_state_machine.png" />
-  </p>
+    <p>
+      <img class="standard-image" alt="The state machine"
+        src="images/the_state_machine.png" />
+    </p>
 
+  </div>
 </body>
 </html>
 ```
