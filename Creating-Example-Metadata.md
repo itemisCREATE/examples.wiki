@@ -1,4 +1,4 @@
-After you have documented your example, the only task left is to write some metadata for YAKINDU SCT's example wizard. The metadata essentially contains the display title of your example and its categories.
+After you have documented your example, the only task left is to write some metadata for YAKINDU Statechart Tools' example wizard. The metadata essentially contains the display title of your example and its categories.
 
 Metadata have to go to the `metadata.json` file. A well-formed metadata file looks like this:
 
