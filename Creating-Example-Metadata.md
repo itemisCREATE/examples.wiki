@@ -23,7 +23,7 @@ What you have to do:
 1. Give your example a unique *ID*. Choose whatever you want.
 1. The *title* **must** be exactly what you have chosen in `index.html`. 
 1. The *description* should be a short summary of your example. One or two sentences suffice.
-1. In priciple you can freely choose the number and names of *categories*. However, please do so properly, so your example can be found.
+1. In priciple you can freely choose the number and names of *categories*. However, please do so properly, so your example can be found. If you have an example that needs a YAKINDU Labs project use the *category* 'labs'.
 1. Use the optional *previewImage* attribute to specify a image file that characterizes your example. Ideally it is 442 pixels wide and 295 pixels high.
 1. Your name goes to the *author* attribute.
 1. If you are working for an *organization*, you can optionally specify it.
